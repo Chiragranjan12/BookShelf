@@ -1,7 +1,5 @@
 # BookShelf Manager
 
-![CI](https://github.com/<your-username>/BookShelf/actions/workflows/ci.yml/badge.svg)
-
 A full-stack book management application built with **Spring Boot 3**, **MySQL**, and **React 18**.
 
 ## Features
